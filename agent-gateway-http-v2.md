@@ -112,6 +112,11 @@ agent. A downgrade does not delete definitions; excess jobs remain in the
 control plane with an `OVER_LIMIT` status and are omitted from the manifest
 until capacity becomes available.
 
+Agents may advertise `driftVersion: 1`. A participating gateway can return an
+optional `drift` challenge on changed or unchanged polls. See
+[managed entry observation v1](managed-crontab-observation-v1.md). Omission
+leaves the normal poll unchanged and conveys no statement about host state.
+
 ## 5. Cron discovery reports
 
 `POST /api/v2/agents/{agentId}/discovery-reports`
