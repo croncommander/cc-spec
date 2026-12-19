@@ -24,6 +24,7 @@ It intentionally does **not** define:
 
 - [Agent-Gateway HTTP API v2](agent-gateway-http-v2.md) — Current HTTPS agent/gateway contract
 - [Execution Report v1](execution-report-v1.md) — Canonical format for reporting cron job executions
+- [Managed entry observation v1](managed-crontab-observation-v1.md) — Optional read-only polling extension
 
 [Agent-Listener v1](agent-listener-spec-v1.md) is the historical WebSocket contract.
 

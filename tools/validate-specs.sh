@@ -23,6 +23,7 @@ required_files=(
   README.md
   agent-gateway-http-v2.md
   execution-report-v1.md
+  managed-crontab-observation-v1.md
   agent-listener-spec-v1.md
 )
 
@@ -32,6 +33,10 @@ done
 
 require_text README.md '(agent-gateway-http-v2.md)'
 require_text README.md '(execution-report-v1.md)'
+require_text README.md '(managed-crontab-observation-v1.md)'
+require_text agent-gateway-http-v2.md '(managed-crontab-observation-v1.md)'
+require_text managed-crontab-observation-v1.md 'POST /api/v2/agents/{agentId}/drift-reports'
+python3 tools/check-observations.py
 require_text README.md '(agent-listener-spec-v1.md)'
 
 require_text agent-gateway-http-v2.md 'All production requests use HTTPS and JSON.'
